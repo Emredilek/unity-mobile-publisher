@@ -1,0 +1,14 @@
+{
+  "name": "com.emredilek.mobile-publisher",
+  "version": "0.1.0",
+  "displayName": "Unity Mobile Publisher",
+  "unity": "6000.0",
+  "description": "Build an Android App Bundle or export an iOS Xcode project in Unity. Verify signing and deliver test builds using a private GitHub Actions repository.",
+  "keywords": ["mobile", "android", "ios", "publishing", "testflight"],
+  "license": "MIT",
+  "author": { "name": "Emredilek", "url": "https://github.com/Emredilek" },
+  "repository": { "type": "git", "url": "https://github.com/Emredilek/unity-mobile-publisher.git" },
+  "documentationUrl": "https://github.com/Emredilek/unity-mobile-publisher#readme",
+  "changelogUrl": "https://github.com/Emredilek/unity-mobile-publisher/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Emredilek/unity-mobile-publisher/blob/main/LICENSE.md"
+}

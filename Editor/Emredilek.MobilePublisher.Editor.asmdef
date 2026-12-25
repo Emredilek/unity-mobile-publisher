@@ -1,0 +1,6 @@
+{
+  "name": "Emredilek.MobilePublisher.Editor",
+  "rootNamespace": "MobilePublisher",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}
